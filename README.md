@@ -29,7 +29,7 @@ No runtime dependencies. Tested with Python 3.10+.
 ## Usage
 
 ```sh
-python -m zokuf input.git
+python3 src/main.py input.git
 ```
 
 Or from code:
